@@ -1,1 +1,138 @@
-body{font-family:system-ui,sans-serif} .markdown-section{max-width:850px} #theme-toggle{position:fixed;right:16px;top:12px;z-index:1000}
+html { scroll-padding-top: calc(var(--bar) + 18px); }
+body, body main, body .content {
+  background: var(--paper);
+  color: var(--copy);
+  font-family: var(--sans);
+}
+body .content { padding-top: var(--bar); }
+body .markdown-section {
+  width: calc(100% - 80px);
+  max-width: min(74ch, 810px);
+  margin: 0 auto;
+  padding: 3.25rem 0 7rem;
+  font-size: var(--reading-size);
+  line-height: 1.78;
+  overflow-wrap: anywhere;
+}
+.markdown-section p, .markdown-section ul, .markdown-section ol {
+  line-height: inherit;
+  margin: 1.05em 0;
+}
+.markdown-section li { margin: .45em 0; }
+.markdown-section li::marker { color: var(--accent); }
+.markdown-section :is(h1,h2,h3,h4,h5,h6,strong),
+.markdown-section .anchor span { color: var(--ink); }
+.markdown-section :is(h1,h2,h3,h4) {
+  font-weight: 700;
+  line-height: 1.24;
+  letter-spacing: -.025em;
+  text-wrap: balance;
+  scroll-margin-top: 1rem;
+}
+.markdown-section h1 { font-size: clamp(1.85em, 4vw, 2.42em); margin: 0 0 .42em; }
+.markdown-section h2 { font-size: 1.5em; margin: 1.9em 0 .65em; }
+.markdown-section h3 { font-size: 1.21em; margin-top: 1.6em; }
+.markdown-section strong { font-weight: 650; }
+.markdown-section a:not(.anchor) {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .2em;
+}
+.markdown-section a:not(.anchor):hover { text-decoration-thickness: 2px; }
+.module-label {
+  display: flex;
+  gap: .7rem;
+  align-items: center;
+  color: var(--accent);
+  font: 600 .82em/1.5 var(--mono);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  margin-bottom: .8rem;
+}
+.module-label::before { content: ""; width: 1.8rem; height: 3px; background: currentColor; }
+.markdown-section .lesson-meta {
+  margin: 0 0 1.6em;
+  padding: 0 0 1.4em;
+  border-bottom: 1px solid var(--rule);
+  font-size: .9em;
+}
+.markdown-section .lesson-meta strong { font-weight: 500; color: var(--muted); }
+.markdown-section code, .markdown-section pre { font-family: var(--mono); }
+.markdown-section :not(pre) > code {
+  font-size: .86em;
+  font-weight: 500;
+  background: var(--inline-bg);
+  color: var(--inline);
+  padding: .08em .32em;
+  margin: 0;
+  border-radius: 5px;
+  white-space: normal;
+}
+.markdown-section pre {
+  margin: 1.5em 0;
+  padding: 1.15em 1.3em;
+  background: #14232b;
+  border: 1px solid #34474e;
+  border-radius: 14px;
+  overflow-x: auto;
+  max-width: 100%;
+  line-height: 1.7;
+  tab-size: 2;
+}
+.markdown-section pre[data-lang]::after { display:none; }
+.markdown-section pre[data-lang]::before {
+  content: attr(data-lang);
+  display: block;
+  color: #98d9c4;
+  font: 600 .76em/1.4 var(--mono);
+  text-transform: uppercase;
+  letter-spacing: .1em;
+  padding-bottom: .8em;
+  margin-bottom: .9em;
+  border-bottom: 1px solid #35464f;
+}
+.markdown-section pre > code {
+  display: block;
+  padding: 0;
+  margin: 0;
+  color: #f1f6fa;
+  background: transparent;
+  font: 400 calc(var(--reading-size) * .83)/1.75 var(--mono);
+  white-space: pre;
+  overflow: visible;
+}
+.markdown-section pre .token { color: #e3edf2; background: transparent; }
+.markdown-section table {
+  display: block;
+  overflow-x: auto;
+  font-size: .94em;
+  margin: 1.45em 0;
+  line-height: 1.55;
+}
+.markdown-section :is(th,td) {
+  text-align: left;
+  padding: .7em 1em;
+  border-color: var(--rule);
+  min-width: 7em;
+}
+.markdown-section th { background: var(--wash); color: var(--ink); }
+.markdown-section tr { background: var(--paper); border-color: var(--rule); }
+.markdown-section tr:nth-child(2n) { background: var(--rail); }
+@media (max-width: 768px) {
+  body .markdown-section { width: calc(100% - 40px); padding-top: 2rem; }
+  .markdown-section h1 { font-size: 1.8em; }
+  .markdown-section h2 { font-size: 1.35em; }
+  .markdown-section pre { padding: 1em; }
+}
+
+.markdown-section pre code .token:is(.operator,.entity,.url,.punctuation) {
+  background: transparent;
+  color: #dce9ed;
+}
+.markdown-section pre code .token.comment { color: #acc1cc; }
+.markdown-section pre code .token:is(.keyword,.tag,.boolean) { color: #dcb5ff; }
+.markdown-section pre code .token:is(.number,.constant,.property) { color: #ffca8e; }
+.markdown-section pre code .token:is(.string,.attr-value) { color: #9ce6b4; }
+.markdown-section pre code .token:is(.function,.class-name) { color: #87dafa; }
