@@ -15,8 +15,10 @@ assets/js/storage.js
 assets/js/theme.js
 config/courses.json
 courses/javascript/README.md
+courses/javascript/assessments/01-pembahasan.md
 courses/javascript/assessments/README.md
 courses/javascript/exercises/README.md
+courses/javascript/modules/01-variables.md
 courses/javascript/modules/README.md
 courses/javascript/projects/README.md
 courses/javascript/roadmap.md
@@ -47,4 +49,4 @@ templates/project-template.md
 - docs: architecture, learning method and development roadmap.
 
 ## Status
-Initial scaffold; module content, completion UI, journal persistence and automated reviews are pending. Browser testing and GitHub Pages deployment are not yet verified.
+Module 01 includes editable examples, stock validation, a mini project, self-assessment, separate solutions and local completion tracking. Modules 02–18, journal persistence and automated reviews are pending.

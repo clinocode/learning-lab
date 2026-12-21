@@ -1,1 +1,8 @@
 button{cursor:pointer;padding:.55rem .85rem;border:1px solid #888;border-radius:6px} .lab-panel{padding:1rem;border:1px solid #888;border-radius:8px;margin:1rem 0}
+.lab-panel textarea { display:block; box-sizing:border-box; padding:1rem; margin-bottom:.8rem; background:#14223a; color:#e4efff; font:15px/1.55 monospace; border-radius:6px; resize:vertical; }
+.lab-panel button:first-of-type, button[data-complete] { background:#096858; color:white; border-color:transparent; }
+.markdown-section .lab-output { padding:.8rem; background:#edf6f5; color:#193936; }
+.lab-output:empty { display:none; }
+.markdown-section summary { cursor:pointer; padding:.6rem 0; font-weight:600; }
+html[data-theme=dark] .markdown-section :is(strong,th,td,summary,.lab-output) { color:#e4e7ee; }
+html[data-theme=dark] .markdown-section tr { background:#252b38; }

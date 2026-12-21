@@ -1,6 +1,6 @@
 # JavaScript roadmap
 
-1. Variables and data types — planned
+1. [Variabel dan tipe data](modules/01-variables.md) — tersedia
 2. Operators and type coercion — planned
 3. Conditional logic — planned
 4. Loops and iteration — planned
