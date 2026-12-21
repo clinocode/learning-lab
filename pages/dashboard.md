@@ -2,6 +2,8 @@
 
 <div data-progress>0 modul selesai</div>
 
-[01 · Variabel dan tipe data](../courses/javascript/modules/01-variables.md)
+[Mulai dari 01 · Variabel dan tipe data](../courses/javascript/modules/01-variables.md)
 
-Progres tersimpan di browser ini. [Lihat roadmap](../courses/javascript/roadmap.md)
+[Buka seluruh modul](../courses/javascript/roadmap.md) · [Studi kasus akhir](../courses/javascript/modules/18-final-project.md)
+
+Progres tersimpan di browser ini.

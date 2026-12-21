@@ -6,95 +6,147 @@
       "modules": [
         {
           "id": 1,
-          "title": "Variables and data types",
+          "title": "Variabel dan tipe data",
           "status": "published",
           "path": "courses/javascript/modules/01-variables.md",
-          "solution": "courses/javascript/assessments/01-pembahasan.md"
+          "solution": "courses/javascript/assessments/01-pembahasan.md",
+          "goal": "Memilih tipe nilai untuk data stok"
         },
         {
           "id": 2,
-          "title": "Operators and type coercion",
-          "status": "planned"
+          "title": "Operator dan konversi tipe",
+          "status": "published",
+          "goal": "Menelusuri total tagihan yang salah",
+          "path": "courses/javascript/modules/02-operators.md",
+          "solution": "courses/javascript/assessments/02-pembahasan.md"
         },
         {
           "id": 3,
-          "title": "Conditional logic",
-          "status": "planned"
+          "title": "Percabangan dan logika kondisi",
+          "status": "published",
+          "goal": "Mengubah aturan persetujuan menjadi keputusan",
+          "path": "courses/javascript/modules/03-conditions.md",
+          "solution": "courses/javascript/assessments/03-pembahasan.md"
         },
         {
           "id": 4,
-          "title": "Loops and iteration",
-          "status": "planned"
+          "title": "Perulangan dan akumulasi",
+          "status": "published",
+          "goal": "Menghitung laporan tanpa menggandakan kode",
+          "path": "courses/javascript/modules/04-loops.md",
+          "solution": "courses/javascript/assessments/04-pembahasan.md"
         },
         {
           "id": 5,
-          "title": "Functions",
-          "status": "planned"
+          "title": "Fungsi dan nilai kembali",
+          "status": "published",
+          "goal": "Memusatkan aturan perhitungan harga",
+          "path": "courses/javascript/modules/05-functions.md",
+          "solution": "courses/javascript/assessments/05-pembahasan.md"
         },
         {
           "id": 6,
-          "title": "Arrays",
-          "status": "planned"
+          "title": "Array dan urutan data",
+          "status": "published",
+          "goal": "Mengelola antrean barang",
+          "path": "courses/javascript/modules/06-arrays.md",
+          "solution": "courses/javascript/assessments/06-pembahasan.md"
         },
         {
           "id": 7,
-          "title": "Objects",
-          "status": "planned"
+          "title": "Objek dan referensi",
+          "status": "published",
+          "goal": "Membaca dan memperbarui data produk",
+          "path": "courses/javascript/modules/07-objects.md",
+          "solution": "courses/javascript/assessments/07-pembahasan.md"
         },
         {
           "id": 8,
-          "title": "Scope and closures",
-          "status": "planned"
+          "title": "Scope dan closure",
+          "status": "published",
+          "goal": "Menjaga penghitung tiap gudang tetap terpisah",
+          "path": "courses/javascript/modules/08-closures.md",
+          "solution": "courses/javascript/assessments/08-pembahasan.md"
         },
         {
           "id": 9,
-          "title": "Array methods",
-          "status": "planned"
+          "title": "Metode array dan laporan",
+          "status": "published",
+          "goal": "Memilih, mengubah, dan menjumlahkan baris",
+          "path": "courses/javascript/modules/09-array-methods.md",
+          "solution": "courses/javascript/assessments/09-pembahasan.md"
         },
         {
           "id": 10,
-          "title": "DOM manipulation",
-          "status": "planned"
+          "title": "DOM dan tampilan halaman",
+          "status": "published",
+          "goal": "Menerjemahkan data menjadi elemen HTML",
+          "path": "courses/javascript/modules/10-dom.md",
+          "solution": "courses/javascript/assessments/10-pembahasan.md"
         },
         {
           "id": 11,
-          "title": "Events and forms",
-          "status": "planned"
+          "title": "Event dan formulir",
+          "status": "published",
+          "goal": "Memeriksa jumlah saat formulir dikirim",
+          "path": "courses/javascript/modules/11-events.md",
+          "solution": "courses/javascript/assessments/11-pembahasan.md"
         },
         {
           "id": 12,
-          "title": "Async JavaScript",
-          "status": "planned"
+          "title": "JavaScript asinkron",
+          "status": "published",
+          "goal": "Memahami urutan hasil operasi tertunda",
+          "path": "courses/javascript/modules/12-async.md",
+          "solution": "courses/javascript/assessments/12-pembahasan.md"
         },
         {
           "id": 13,
-          "title": "Fetch API and JSON",
-          "status": "planned"
+          "title": "Fetch API dan JSON",
+          "status": "published",
+          "goal": "Mengubah respons API menjadi data produk",
+          "path": "courses/javascript/modules/13-fetch.md",
+          "solution": "courses/javascript/assessments/13-pembahasan.md"
         },
         {
           "id": 14,
-          "title": "Error handling",
-          "status": "planned"
+          "title": "Penanganan error",
+          "status": "published",
+          "goal": "Membedakan kegagalan dari stok kosong",
+          "path": "courses/javascript/modules/14-errors.md",
+          "solution": "courses/javascript/assessments/14-pembahasan.md"
         },
         {
           "id": 15,
-          "title": "LocalStorage",
-          "status": "planned"
+          "title": "Penyimpanan dengan localStorage",
+          "status": "published",
+          "goal": "Mempertahankan progres di browser",
+          "path": "courses/javascript/modules/15-storage.md",
+          "solution": "courses/javascript/assessments/15-pembahasan.md"
         },
         {
           "id": 16,
-          "title": "Modules and architecture",
-          "status": "planned"
+          "title": "ES Modules dan arsitektur",
+          "status": "published",
+          "goal": "Memisahkan aturan bisnis dari tampilan",
+          "path": "courses/javascript/modules/16-modules.md",
+          "solution": "courses/javascript/assessments/16-pembahasan.md"
         },
         {
           "id": 17,
-          "title": "Testing and debugging",
-          "status": "planned"
+          "title": "Pengujian dan debugging",
+          "status": "published",
+          "goal": "Menemukan kesalahan pada batas aturan",
+          "path": "courses/javascript/modules/17-testing.md",
+          "solution": "courses/javascript/assessments/17-pembahasan.md"
         },
         {
           "id": 18,
-          "title": "Final project",
-          "status": "planned"
+          "title": "Proyek akhir · Inventaris dan pengadaan",
+          "status": "published",
+          "goal": "Menghubungkan stok, keputusan pembelian, dan penerimaan",
+          "path": "courses/javascript/modules/18-final-project.md",
+          "solution": "courses/javascript/assessments/18-pembahasan.md"
         }
       ]
     }

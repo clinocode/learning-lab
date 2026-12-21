@@ -1,3 +1,22 @@
 # JavaScript
 
-[Roadmap](roadmap.md)
+[Roadmap 18 modul](roadmap.md) · [Indeks pembahasan](assessments/README.md)
+
+- [01 · Variabel dan tipe data](modules/01-variables.md)
+- [02 · Operator dan konversi tipe](modules/02-operators.md)
+- [03 · Percabangan dan logika kondisi](modules/03-conditions.md)
+- [04 · Perulangan dan akumulasi](modules/04-loops.md)
+- [05 · Fungsi dan nilai kembali](modules/05-functions.md)
+- [06 · Array dan urutan data](modules/06-arrays.md)
+- [07 · Objek dan referensi](modules/07-objects.md)
+- [08 · Scope dan closure](modules/08-closures.md)
+- [09 · Metode array dan laporan](modules/09-array-methods.md)
+- [10 · DOM dan tampilan halaman](modules/10-dom.md)
+- [11 · Event dan formulir](modules/11-events.md)
+- [12 · JavaScript asinkron](modules/12-async.md)
+- [13 · Fetch API dan JSON](modules/13-fetch.md)
+- [14 · Penanganan error](modules/14-errors.md)
+- [15 · Penyimpanan dengan localStorage](modules/15-storage.md)
+- [16 · ES Modules dan arsitektur](modules/16-modules.md)
+- [17 · Pengujian dan debugging](modules/17-testing.md)
+- [18 · Proyek akhir · Inventaris dan pengadaan](modules/18-final-project.md)

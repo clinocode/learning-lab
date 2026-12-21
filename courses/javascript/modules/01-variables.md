@@ -126,6 +126,6 @@ Pemeriksaan tipe saja bisa menyesatkan. Konversi `Number("abc")` menghasilkan `N
 
 Pertahankan identitas seperti `"007"` dalam bentuk teks. Konversikan jumlah sebelum menjumlahkannya dan periksa input mentah agar kolom kosong tidak dianggap nol. Pilih const atau let berdasarkan kebutuhan penugasan ulang.
 
-[Baca contoh lengkap kartu stok](../assessments/01-pembahasan.md) · [Kembali ke roadmap](../roadmap.md)
+[Baca contoh lengkap kartu stok](../assessments/01-pembahasan.md) · [Roadmap](../roadmap.md) · [Lanjut ke 02 · Operator dan konversi tipe](02-operators.md)
 
 <button type="button" data-complete="javascript-01">Tandai modul selesai</button>

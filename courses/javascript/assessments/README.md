@@ -1,3 +1,20 @@
-# Assessments
+# Pembahasan per modul
 
-Mastery checks dan pembahasan terpisah.
+- [01 · Variabel dan tipe data](01-pembahasan.md)
+- [02 · Operator dan konversi tipe](02-pembahasan.md)
+- [03 · Percabangan dan logika kondisi](03-pembahasan.md)
+- [04 · Perulangan dan akumulasi](04-pembahasan.md)
+- [05 · Fungsi dan nilai kembali](05-pembahasan.md)
+- [06 · Array dan urutan data](06-pembahasan.md)
+- [07 · Objek dan referensi](07-pembahasan.md)
+- [08 · Scope dan closure](08-pembahasan.md)
+- [09 · Metode array dan laporan](09-pembahasan.md)
+- [10 · DOM dan tampilan halaman](10-pembahasan.md)
+- [11 · Event dan formulir](11-pembahasan.md)
+- [12 · JavaScript asinkron](12-pembahasan.md)
+- [13 · Fetch API dan JSON](13-pembahasan.md)
+- [14 · Penanganan error](14-pembahasan.md)
+- [15 · Penyimpanan dengan localStorage](15-pembahasan.md)
+- [16 · ES Modules dan arsitektur](16-pembahasan.md)
+- [17 · Pengujian dan debugging](17-pembahasan.md)
+- [18 · Proyek akhir · Inventaris dan pengadaan](18-pembahasan.md)
