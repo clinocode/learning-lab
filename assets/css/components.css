@@ -134,3 +134,60 @@ body .sidebar .sidebar-nav .app-sub-sidebar li::before { display: none; }
 body .sidebar .sidebar-nav li > a { max-width: 100%; }
 body .sidebar .sidebar-nav li > a:focus-visible { outline-offset: -2px; }
 body .sidebar-toggle .sidebar-toggle-button span { background-color: var(--ink); }
+
+/* Course link and disclosure remain independent keyboard targets. */
+body .sidebar .sidebar-nav .course-group { position: relative; }
+body .sidebar .sidebar-nav .course-group > a {
+  padding-right: 2.8rem;
+  min-height: 42px;
+}
+.course-toggle {
+  display: grid;
+  place-items: center;
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 42px;
+  height: 42px;
+  background: transparent;
+  color: var(--accent);
+  border: 0;
+  border-radius: 8px;
+}
+.course-toggle:hover { background: var(--wash); }
+.course-toggle::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: rotate(-45deg);
+}
+.course-toggle[aria-expanded="true"]::after { transform: rotate(45deg); }
+body .sidebar .sidebar-nav #javascript-modules {
+  margin: .25rem 0 .75rem 1.1rem;
+  padding-left: .55rem;
+  border-left: 1px solid var(--rule);
+}
+#javascript-modules[hidden],
+.course-group > .app-sub-sidebar { display: none !important; }
+body .sidebar .sidebar-nav #javascript-modules > li > a {
+  display: grid;
+  grid-template-columns: 1.6rem minmax(0, 1fr);
+  gap: .45rem;
+  align-items: start;
+  font-size: .96rem;
+  padding: .55rem .45rem;
+}
+.module-number {
+  font: 500 .8rem/1.3rem var(--mono);
+  color: var(--accent);
+  text-align: center;
+}
+body .sidebar .sidebar-nav #javascript-modules .app-sub-sidebar {
+  padding-left: 1.65rem;
+}
+body .sidebar .sidebar-nav #javascript-modules .app-sub-sidebar li > a {
+  font-size: .9rem;
+  padding: .35rem .65rem;
+}
