@@ -1,0 +1,1 @@
+window.$docsify={name:'Learning Lab',loadSidebar:true,alias:{'/.*/_sidebar.md':'/_sidebar.md'},subMaxLevel:2,search:'auto',plugins:[function(hook){hook.doneEach(function(){document.querySelectorAll('[data-playground]').forEach(el=>LabPlayground.mount(el));const p=document.querySelector('[data-progress]');if(p)p.textContent=LabProgress.all().length+' modul selesai';})}]};

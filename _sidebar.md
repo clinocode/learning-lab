@@ -1,0 +1,7 @@
+- [Home](/)
+- [Dashboard](pages/dashboard.md)
+- [JavaScript roadmap](courses/javascript/roadmap.md)
+- [Experiment Lab](pages/experiment-lab.md)
+- [Learning Journal](pages/learning-journal.md)
+- [Review Center](pages/review-center.md)
+- [Learning Method](docs/learning-methodology.md)

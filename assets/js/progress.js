@@ -1,0 +1,1 @@
+window.LabProgress={all(){return LabStorage.get('completed',[])},mark(id){return LabStorage.set('completed',[...new Set([...this.all(),id])])}};

@@ -1,0 +1,1 @@
+window.LabStorage={get(key,fallback){try{return JSON.parse(localStorage.getItem('lab.v1.'+key))??fallback}catch{return fallback}},set(key,value){try{localStorage.setItem('lab.v1.'+key,JSON.stringify(value));return true}catch{return false}}};

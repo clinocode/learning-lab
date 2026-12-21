@@ -1,0 +1,100 @@
+{
+  "courses": [
+    {
+      "id": "javascript",
+      "title": "JavaScript",
+      "modules": [
+        {
+          "id": 1,
+          "title": "Variables and data types",
+          "status": "planned"
+        },
+        {
+          "id": 2,
+          "title": "Operators and type coercion",
+          "status": "planned"
+        },
+        {
+          "id": 3,
+          "title": "Conditional logic",
+          "status": "planned"
+        },
+        {
+          "id": 4,
+          "title": "Loops and iteration",
+          "status": "planned"
+        },
+        {
+          "id": 5,
+          "title": "Functions",
+          "status": "planned"
+        },
+        {
+          "id": 6,
+          "title": "Arrays",
+          "status": "planned"
+        },
+        {
+          "id": 7,
+          "title": "Objects",
+          "status": "planned"
+        },
+        {
+          "id": 8,
+          "title": "Scope and closures",
+          "status": "planned"
+        },
+        {
+          "id": 9,
+          "title": "Array methods",
+          "status": "planned"
+        },
+        {
+          "id": 10,
+          "title": "DOM manipulation",
+          "status": "planned"
+        },
+        {
+          "id": 11,
+          "title": "Events and forms",
+          "status": "planned"
+        },
+        {
+          "id": 12,
+          "title": "Async JavaScript",
+          "status": "planned"
+        },
+        {
+          "id": 13,
+          "title": "Fetch API and JSON",
+          "status": "planned"
+        },
+        {
+          "id": 14,
+          "title": "Error handling",
+          "status": "planned"
+        },
+        {
+          "id": 15,
+          "title": "LocalStorage",
+          "status": "planned"
+        },
+        {
+          "id": 16,
+          "title": "Modules and architecture",
+          "status": "planned"
+        },
+        {
+          "id": 17,
+          "title": "Testing and debugging",
+          "status": "planned"
+        },
+        {
+          "id": 18,
+          "title": "Final project",
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}

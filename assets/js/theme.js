@@ -1,0 +1,1 @@
+(()=>{const apply=t=>{document.documentElement.dataset.theme=t;LabStorage.set('theme',t)};apply(LabStorage.get('theme','light'));document.getElementById('theme-toggle').onclick=()=>apply(document.documentElement.dataset.theme==='dark'?'light':'dark')})();
