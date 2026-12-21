@@ -9,7 +9,6 @@ assets/css/components.css
 assets/css/main.css
 assets/css/themes.css
 assets/js/app.js
-assets/js/playground.js
 assets/js/progress.js
 assets/js/storage.js
 assets/js/theme.js
@@ -27,7 +26,6 @@ docs/development-roadmap.md
 docs/learning-methodology.md
 index.html
 pages/dashboard.md
-pages/experiment-lab.md
 pages/learning-journal.md
 pages/learning-profile.md
 pages/review-center.md
@@ -41,7 +39,7 @@ templates/project-template.md
 ## Responsibilities
 - Root: Docsify entry, navigation, contributor instructions and documentation.
 - assets/css: layout, components and theme.
-- assets/js: initialization, worker playground, local storage, progress and theme.
+- assets/js: initialization, local storage, progress and theme.
 - config: course metadata.
 - pages: dashboard and learning tools.
 - courses: roadmap and content directories with README placeholders.
@@ -49,4 +47,4 @@ templates/project-template.md
 - docs: architecture, learning method and development roadmap.
 
 ## Status
-Module 01 includes editable examples, stock validation, a mini project, self-assessment, separate solutions and local completion tracking. Modules 02–18, journal persistence and automated reviews are pending.
+Module 01 includes static examples with output, stock validation, a worked case study and local completion tracking. Modules 02–18, journal persistence and automated reviews are pending.

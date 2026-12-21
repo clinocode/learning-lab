@@ -2,7 +2,6 @@
 - [Dashboard](/pages/dashboard.md)
 - [JavaScript roadmap](/courses/javascript/roadmap.md)
   - [01 · Variabel dan tipe data](/courses/javascript/modules/01-variables.md)
-- [Experiment Lab](/pages/experiment-lab.md)
 - [Learning Journal](/pages/learning-journal.md)
 - [Review Center](/pages/review-center.md)
 - [Learning Method](/docs/learning-methodology.md)

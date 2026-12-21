@@ -1,14 +1,15 @@
-# Module title
+# Nomor · Judul modul
 
-## Objectives
-## Challenge
-## Prediction
-## Brief theory and example
-## Experiments
-## Guided discovery
-## Real-world practice
-## Debugging
-## Optimization
-## Mastery check
-## Reflection
-## Spaced review
+## Kasus pembuka
+
+## Konsep utama
+
+## Contoh kode dan hasilnya
+
+## Mengapa hasilnya begitu?
+
+## Kesalahan umum
+
+## Ringkasan
+
+## Bacaan terkait

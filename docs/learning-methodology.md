@@ -1,3 +1,3 @@
-# Learning methodology
+# Metode pembelajaran
 
-Use concrete problems, concise theory and examples, prediction, experiments, discovery, validation, real-world transfer, active recall and spaced repetition. Check instructions and test assumptions. Adjust based on observed learning outcomes.
+Mulai dari satu kasus konkret. Jelaskan konsep dan tunjukkan contoh kode statis beserta hasilnya. Bandingkan dua variasi untuk menjelaskan sebab dan akibat. Tutup dengan ringkasan dan tautan pembahasan. Pembaca bisa mengikuti seluruh materi tanpa menjalankan kode.

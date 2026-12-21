@@ -1,152 +1,131 @@
 # 01 · Variabel dan tipe data
 
-**JavaScript dasar · 45–60 menit · Proyek mini kartu stok**
+**JavaScript dasar · Bacaan 10 menit**
 
-Gudang mencatat kode barang `"007"` dan stok `"7"`. Setelah tiga unit datang, layar menunjukkan **73**. Kalau semua data diubah jadi angka, kode barang malah kehilangan dua nol. Bagaimana cara menjaga keduanya tetap benar?
+Sebuah formulir gudang mengirim kode barang `"007"` dan stok `"7"`. Saat tiga barang datang, aplikasi menampilkan **73**. Padahal stok seharusnya **10**. Mengubah semua kolom menjadi angka juga menimbulkan masalah karena kode barang akan kehilangan dua nol di depan.
 
-Target sesi ini adalah memilih `const` atau `let`, memeriksa tipe dengan `typeof`, dan membedakan data kosong dari nilai nol. Di Learning Lab, setiap blok JavaScript di halaman ini bisa diedit dan dijalankan sendiri. Di GitHub, salin satu blok per percobaan ke konsol browser. Catat prediksi sebelum menekan **Jalankan**.
+Kuncinya ada pada fungsi setiap nilai. Kode barang adalah identitas, sedangkan stok adalah jumlah yang bisa dihitung.
 
-## 1 · Selidiki angka 73
+## 1 · Variabel, nilai, dan tipe
 
-Prediksi tiga baris keluaran. Mana yang akan berubah kalau tanda kutip pada stok dihapus?
+Variabel adalah nama yang merujuk ke sebuah nilai. Dalam `const stok = "7"`, kata `const` mendeklarasikan variabel, `stok` adalah namanya, dan `"7"` adalah nilai awalnya. Tanda kutip membuat nilai itu berupa teks atau *string*.
 
 ```js
 const kode = "007";
 const stok = "7";
 const masuk = 3;
-console.log(kode, typeof kode);
-console.log(stok, typeof stok);
-console.log(stok + masuk);
+
+console.log(kode, typeof kode);    // 007 string
+console.log(stok, typeof stok);    // 7 string
+console.log(masuk, typeof masuk);  // 3 number
 ```
 
-1. Jalankan sekali tanpa mengubah apa pun.
-2. Ubah hanya `"7"` menjadi `7`. Jalankan lagi. Perhatikan baris kedua dan ketiga.
-3. Kembalikan tanda kutip. Ganti operasi terakhir menjadi `Number(stok) + masuk`. Cetak `typeof stok` lagi. Apakah data asal ikut berubah?
+`console.log` menampilkan nilai. Operator `typeof` menghasilkan teks yang menjelaskan tipe nilai tersebut. Komentar setelah `//` menunjukkan hasil setiap baris.
 
-**Apa yang terjadi?** Variabel memberi nama pada suatu nilai. `=` menyimpan nilai di sebelah kanan ke nama di sebelah kiri. `console.log` menampilkan hasil, sedangkan `typeof` memberi tahu tipe nilai saat itu. Dalam contoh ini, `+` menyambung teks jika salah satu sisi berupa string. Dua number dijumlahkan. `Number(stok)` menghasilkan nilai baru sehingga string asal tetap utuh.
+JavaScript memiliki tipe dinamis. Nilai yang dirujuk variabel bisa berganti tipe saat diberi nilai baru.
 
-**Uji dugaan.** Kalau stok awal `"12"` dan kiriman 4, prediksi hasil sebelum dan sesudah konversi. Kenapa kode barang tetap perlu tanda kutip?
+```js
+let jumlah = "7";
+console.log(typeof jumlah);  // string
 
-## 2 · Apa yang boleh berubah?
+jumlah = Number(jumlah);
+console.log(typeof jumlah);  // number
+```
 
-Satu transaksi memakai harga tetap. Jumlah unit berubah setelah pelanggan mengoreksi pesanan. Tebak apakah kedua total ikut berubah.
+Pada baris penugasan, JavaScript menghitung sisi kanan dahulu. Fungsi `Number` mengubah teks menjadi angka, lalu `=` menyimpan hasilnya ke variabel yang sama.
+
+## 2 · Kenapa hasilnya 73?
+
+```js
+const stok = "7";
+const masuk = 3;
+
+console.log(stok + masuk);          // 73
+console.log(Number(stok) + masuk);  // 10
+console.log(typeof stok);           // string
+```
+
+Di baris pertama, operator `+` menggabungkan teks `"7"` dengan representasi teks dari angka 3. Hasilnya adalah string `"73"`. Di baris kedua, kedua sisi sudah berupa angka sehingga hasilnya adalah number `10`.
+
+Baris terakhir menunjukkan perbedaan antara **mengonversi nilai** dan **menyimpan hasil konversi**. Pemanggilan `Number(stok)` menghasilkan angka baru. Variabel asal tetap berisi teks karena tidak ada penugasan ulang.
+
+## 3 · Kapan memakai const dan let?
+
+Gunakan `const` ketika nama variabel cukup diberi nilai sekali. Gunakan `let` ketika kode perlu memberi nilai baru pada nama yang sama.
 
 ```js
 const harga = 12500;
 let jumlah = 2;
 const totalAwal = harga * jumlah;
+
 jumlah = 3;
-console.log(totalAwal, harga * jumlah);
+console.log(totalAwal);       // 25000
+console.log(harga * jumlah);  // 37500
 ```
 
-Ganti `let` dengan `const` lalu jalankan lagi. Cari baris yang memicu error. Kembalikan ke `let` dan ubah jumlah menjadi 4.
+Saat `totalAwal` dibuat, nilai `jumlah` masih 2. Variabel itu menyimpan hasil perhitungan pada saat tersebut. Setelah jumlah berubah, ekspresi yang dihitung ulang memakai nilai terbaru.
 
-- Pakai **const** saat nama itu cukup diberi nilai sekali. Memberi nilai baru ke nama yang sama memicu `TypeError`. Isi objek yang ditunjuk oleh const masih bisa berubah.
-- Pakai **let** saat perlu menugaskan ulang nilai. Deklarasikan sekali, lalu gunakan `jumlah = 3` untuk memperbaruinya.
-- `totalAwal` menyimpan hasil saat baris tersebut dijalankan. JavaScript tidak otomatis menghitung ulang ekspresi lama.
+Jika `jumlah` dideklarasikan dengan `const`, penugasan `jumlah = 3` memicu `TypeError`. Aturan const berlaku pada penugasan ulang variabel. Properti objek yang disimpan dalam const masih bisa diperbarui.
 
-Keduanya berlaku dalam blok tempat deklarasinya. Saat membaca kode lama, kamu mungkin menemukan `var` yang cakupannya mengikuti fungsi atau lingkup terluar. Untuk latihan ini gunakan const dan let.
+Kedua deklarasi berlaku di blok tempatnya dibuat, misalnya di dalam kurung kurawal sebuah kondisi. Kode lama juga sering memakai `var`, yang cakupannya mengikuti fungsi atau lingkup terluar.
 
-## 3 · Kosong, nol, atau belum tahu?
+## 4 · Nol, kosong, dan belum diketahui
 
-Barang habis, jumlah belum diperiksa, dan pemasok sengaja dikosongkan adalah tiga kondisi berbeda. Prediksi tipe tiap nilai di bawah.
+| Nilai | Tipe atau jenis nilai | Arti dalam aplikasi gudang |
+| --- | --- | --- |
+| `"007"` | string | Kode barang dengan format tetap |
+| `0` | number | Stok sudah dihitung dan habis |
+| `false` | boolean | Barang tidak tersedia |
+| `undefined` | undefined | Hasil hitung belum diisi |
+| `null` | null | Pemasok sengaja dikosongkan |
 
 ```js
 let hasilHitung;
 const pemasok = null;
 const stok = 0;
 const tersedia = stok > 0;
-console.log(hasilHitung, typeof hasilHitung);
-console.log(pemasok, typeof pemasok);
-console.log(stok, typeof stok);
-console.log(tersedia, typeof tersedia);
+
+console.log(hasilHitung);            // undefined
+console.log(pemasok === null);       // true
+console.log(typeof pemasok);         // object
+console.log(tersedia);               // false
 ```
 
-| Nilai | Makna yang dipilih untuk aplikasi ini |
-| --- | --- |
-| `"007"` · string | Teks yang formatnya perlu dipertahankan |
-| `0` · number | Stok sudah dihitung dan habis |
-| `false` · boolean | Jawaban untuk pertanyaan apakah barang tersedia |
-| `undefined` | Variabel sudah dideklarasikan dan belum diberi nilai |
-| `null` | Aplikasi sengaja menandai pemasok kosong |
+Variabel let tanpa nilai awal berisi `undefined` setelah deklarasinya. Di sini pengembang memilih `null` untuk menandai ketiadaan pemasok secara eksplisit. Karena alasan historis, `typeof null` menghasilkan `"object"`. Pemeriksaan langsung `pemasok === null` lebih tepat. Operator `===` membandingkan nilai tanpa mengonversi tipe.
 
-Ada keanehan historis pada `typeof null` yang menghasilkan `"object"`. Gunakan `pemasok === null` untuk mengecek null secara langsung. Operator `===` membandingkan tanpa mengubah tipe.
+Perbedaan ini memengaruhi laporan. Stok nol bisa masuk daftar barang habis. Stok yang belum diperiksa perlu masuk daftar pengecekan.
 
-**Coba lagi.** Ubah stok jadi 1. Ganti `let hasilHitung;` dengan `let hasilHitung = 0;`. Jelaskan perubahan setiap baris menggunakan bahasa sendiri.
+## 5 · Konversi dan validasi input
 
-## 4 · Debug formulir stok
+Formulir menerima kiriman dalam unit utuh, termasuk nol. Setiap input berupa string. Konversi menghasilkan nilai numerik, sedangkan validasi menentukan apakah nilai itu bisa diterima.
 
-Melakukan konversi saja belum cukup. Coba masukkan `"0"`, `""`, `"  "`, `"abc"`, `"-1"` dan `"2.5"` satu per satu. Mana yang lolos secara keliru jika satuan hanya boleh bilangan bulat nonnegatif?
+| Input | Hasil Number | Keputusan |
+| --- | --- | --- |
+| `"0"` | 0 | Terima |
+| `" 4 "` | 4 | Terima |
+| `""` atau `"  "` | 0 | Tolak karena kosong |
+| `"-1"` | -1 | Tolak karena negatif |
+| `"2.5"` | 2.5 | Tolak karena pecahan |
+| `"abc"` | NaN | Tolak karena konversi gagal |
 
 ```js
 const input = "  ";
 const unit = Number(input);
-console.log(unit, typeof unit);
-console.log("Diterima?", unit >= 0);
+const valid = input.trim() !== "" &&
+              Number.isSafeInteger(unit) && unit >= 0;
+
+console.log(unit);   // 0
+console.log(valid);  // false
 ```
 
-**Misi perbaikan.** Tolak teks kosong dan spasi. Terima nol. Tolak pecahan, angka negatif dan teks yang gagal dikonversi. Input selalu berupa string.
+`trim()` menghapus spasi di tepi teks. Syarat pertama memastikan masih ada isi. Syarat kedua memeriksa apakah hasilnya bilangan bulat dalam rentang aman JavaScript. Syarat terakhir menolak bilangan negatif. Operator `&&` mengharuskan ketiga pemeriksaan bernilai benar.
 
-<details>
-<summary>Petunjuk 1 · Cek sebelum mengonversi</summary>
+Pemeriksaan tipe saja bisa menyesatkan. Konversi `Number("abc")` menghasilkan `NaN`, tetapi `typeof NaN` tetap menghasilkan `"number"`.
 
-Gunakan <code>input.trim() !== ""</code> untuk memeriksa apakah ada isi setelah spasi tepi dibuang. String kosong menjadi nol saat dikonversi.
+## Ringkasan
 
-</details>
+Pertahankan identitas seperti `"007"` dalam bentuk teks. Konversikan jumlah sebelum menjumlahkannya dan periksa input mentah agar kolom kosong tidak dianggap nol. Pilih const atau let berdasarkan kebutuhan penugasan ulang.
 
-<details>
-<summary>Petunjuk 2 · Gabungkan syarat</summary>
-
-<code>Number.isSafeInteger(unit)</code> memeriksa bilangan bulat dalam rentang aman JavaScript. Gabungkan tiga syarat dengan <code>&amp;&amp;</code> agar semuanya harus benar. Konversi gagal bisa menghasilkan <code>NaN</code> yang tetap bertipe number.
-
-</details>
-
-## 5 · Proyek mini kartu stok
-
-Tulis solusi dari kode awal berikut. Jaga kode barang tetap utuh. Hitung stok akhir, nilai persediaan dalam rupiah dan status tersedia. Jika kiriman tidak valid, cetak hanya pesan penolakan. Asumsikan stok awal dan harga sudah valid serta nilainya kecil.
-
-```js
-const kode = "0042";
-const harga = 12500;
-const awal = 7;
-const kiriman = "3";
-// Tambahkan validasi dan perhitungan di sini.
-console.log(kode);
-```
-
-Gunakan pola `if (valid) { ... } else { ... }` untuk memilih jalur. Uji semua baris, termasuk perubahan stok awal.
-
-| Awal | Kiriman | Hasil yang diharapkan |
-| --- | --- | --- |
-| 7 | `"3"` | 0042 10 125000 true |
-| 0 | `"0"` | 0042 0 0 false |
-| 2 | `" 4 "` | 0042 6 75000 true |
-| 7 | `""`, `"-2"`, `"1.5"` atau `"abc"` | Kiriman tidak valid |
-
-**Tantangan tambahan.** Bisakah kamu mengonversi kiriman sekali saja dan memakai ulang stok akhir untuk dua hasil lainnya? Jelaskan kapan kamu perlu mengganti salah satu const dengan let.
-
-## 6 · Tes mandiri
-
-Tutup contoh di atas. Beri satu poin per jawaban yang benar beserta alasannya.
-
-1. Apa hasil `"8" + 2` dan `Number("8") + 2`? Sebutkan tipe masing-masing.
-2. Pilih deklarasi untuk nomor pesanan `"0009"` yang tetap dan jumlah barang yang akan diperbarui. Mengapa?
-3. Setelah `let a = 2; const b = a; a = 5;`, berapa nilai b?
-4. Dengan apa kamu membedakan pemasok yang sengaja dikosongkan dari variabel yang belum diberi nilai?
-5. Kenapa `typeof Number("abc")` saja tidak cukup untuk memvalidasi stok?
-
-[Bandingkan dengan pembahasan dan solusi proyek](../assessments/01-pembahasan.md)
-
-**Kriteria selesai** — Minimal 4 dari 5 poin dan seluruh kasus proyek lulus. Kalau ada yang meleset, ubah satu input dan jelaskan kenapa hasilnya berubah sebelum mencoba lagi.
+[Baca contoh lengkap kartu stok](../assessments/01-pembahasan.md) · [Kembali ke roadmap](../roadmap.md)
 
 <button type="button" data-complete="javascript-01">Tandai modul selesai</button>
-
-## 7 · Ulangi tanpa melihat kode
-
-Tulis satu prediksi yang meleset, penyebabnya, dan percobaan yang membuktikannya. Simpan di catatan sendiri.
-
-- **Besok** — Dari ingatan, jelaskan perbedaan `0`, `"0"`, `false`, `null` dan `undefined`.
-- **Hari ke-3** — Terapkan validasi yang sama pada jumlah tiket dengan syarat minimal satu.
-- **Hari ke-7** — Bangun ulang kartu stok dengan dua kiriman. Apa yang terjadi jika kiriman kedua tidak valid?
-
-[Kembali ke roadmap](../roadmap.md)

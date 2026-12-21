@@ -1,3 +1,3 @@
 # Architecture
 
-Docsify renders Markdown client-side. Static assets provide UI, local storage and a worker-based playground with a two-second timeout. Worker isolation is not a security boundary for untrusted code. No backend or cross-device sync. Deploy from main/root using GitHub Pages.
+Docsify renders Markdown and static code examples. JavaScript handles navigation, theme and completion tracking. Progress stays in localStorage on the current browser. GitHub Pages can serve the repository root without a build step.
