@@ -1,3 +1,379 @@
 {
-  "courses": []
+  "courses": [
+    {
+      "id": "skd",
+      "title": "Persiapan SKD CPNS",
+      "path": "courses/skd/roadmap.md",
+      "phases": [
+        "Kenali pola soal",
+        "Kuasai dasar",
+        "Uji cara menjawab",
+        "Latih kecepatan",
+        "Mantapkan strategi",
+        "Siap ujian"
+      ],
+      "modules": [
+        {
+          "id": 1,
+          "topic": "SKD",
+          "title": "Tes awal",
+          "path": "courses/skd/modules/01.md",
+          "solution": "courses/skd/pembahasan/01.md",
+          "minutes": 45,
+          "phase": 1,
+          "status": "published"
+        },
+        {
+          "id": 2,
+          "topic": "TIU",
+          "title": "Hitung cepat",
+          "path": "courses/skd/modules/02.md",
+          "solution": "courses/skd/pembahasan/02.md",
+          "minutes": 60,
+          "phase": 1,
+          "status": "published"
+        },
+        {
+          "id": 3,
+          "topic": "TWK",
+          "title": "Pancasila",
+          "path": "courses/skd/modules/03.md",
+          "solution": "courses/skd/pembahasan/03.md",
+          "minutes": 60,
+          "phase": 1,
+          "status": "published"
+        },
+        {
+          "id": 4,
+          "topic": "TKP",
+          "title": "Pelayanan publik",
+          "path": "courses/skd/modules/04.md",
+          "solution": "courses/skd/pembahasan/04.md",
+          "minutes": 30,
+          "phase": 1,
+          "status": "published"
+        },
+        {
+          "id": 5,
+          "topic": "TIU",
+          "title": "Deret angka",
+          "path": "courses/skd/modules/05.md",
+          "solution": "courses/skd/pembahasan/05.md",
+          "minutes": 30,
+          "phase": 1,
+          "status": "published"
+        },
+        {
+          "id": 6,
+          "topic": "TIU",
+          "title": "Silogisme dan penalaran induktif",
+          "path": "courses/skd/modules/06.md",
+          "solution": "courses/skd/pembahasan/06.md",
+          "minutes": 75,
+          "phase": 1,
+          "status": "published"
+        },
+        {
+          "id": 7,
+          "topic": "SKD",
+          "title": "Tes campuran",
+          "path": "courses/skd/modules/07.md",
+          "solution": "courses/skd/pembahasan/07.md",
+          "minutes": 75,
+          "phase": 1,
+          "status": "published"
+        },
+        {
+          "id": 8,
+          "topic": "TWK",
+          "title": "UUD 1945",
+          "path": "courses/skd/modules/08.md",
+          "solution": "courses/skd/pembahasan/08.md",
+          "minutes": 60,
+          "phase": 2,
+          "status": "published"
+        },
+        {
+          "id": 9,
+          "topic": "TIU",
+          "title": "Perbandingan kuantitatif",
+          "path": "courses/skd/modules/09.md",
+          "solution": "courses/skd/pembahasan/09.md",
+          "minutes": 60,
+          "phase": 2,
+          "status": "published"
+        },
+        {
+          "id": 10,
+          "topic": "TKP",
+          "title": "Jejaring kerja",
+          "path": "courses/skd/modules/10.md",
+          "solution": "courses/skd/pembahasan/10.md",
+          "minutes": 60,
+          "phase": 2,
+          "status": "published"
+        },
+        {
+          "id": 11,
+          "topic": "TIU",
+          "title": "Soal cerita",
+          "path": "courses/skd/modules/11.md",
+          "solution": "courses/skd/pembahasan/11.md",
+          "minutes": 60,
+          "phase": 2,
+          "status": "published"
+        },
+        {
+          "id": 12,
+          "topic": "TWK",
+          "title": "Nasionalisme dan bela negara",
+          "path": "courses/skd/modules/12.md",
+          "solution": "courses/skd/pembahasan/12.md",
+          "minutes": 45,
+          "phase": 2,
+          "status": "published"
+        },
+        {
+          "id": 13,
+          "topic": "TIU",
+          "title": "Serial, analogi, dan matriks gambar",
+          "path": "courses/skd/modules/13.md",
+          "solution": "courses/skd/pembahasan/13.md",
+          "minutes": 75,
+          "phase": 2,
+          "status": "published"
+        },
+        {
+          "id": 14,
+          "topic": "SKD",
+          "title": "Simulasi 1 · Skor awal",
+          "path": "courses/skd/modules/14.md",
+          "solution": "courses/skd/pembahasan/14.md",
+          "minutes": 120,
+          "phase": 2,
+          "status": "published"
+        },
+        {
+          "id": 15,
+          "topic": "SKD",
+          "title": "Bedah simulasi 1",
+          "path": "courses/skd/modules/15.md",
+          "solution": "courses/skd/pembahasan/15.md",
+          "minutes": 60,
+          "phase": 3,
+          "status": "published"
+        },
+        {
+          "id": 16,
+          "topic": "TWK",
+          "title": "NKRI dan Bhinneka Tunggal Ika",
+          "path": "courses/skd/modules/16.md",
+          "solution": "courses/skd/pembahasan/16.md",
+          "minutes": 60,
+          "phase": 3,
+          "status": "published"
+        },
+        {
+          "id": 17,
+          "topic": "TKP",
+          "title": "Sosial budaya dan antiradikalisme",
+          "path": "courses/skd/modules/17.md",
+          "solution": "courses/skd/pembahasan/17.md",
+          "minutes": 60,
+          "phase": 3,
+          "status": "published"
+        },
+        {
+          "id": 18,
+          "topic": "TIU",
+          "title": "Penalaran analitis",
+          "path": "courses/skd/modules/18.md",
+          "solution": "courses/skd/pembahasan/18.md",
+          "minutes": 60,
+          "phase": 3,
+          "status": "published"
+        },
+        {
+          "id": 19,
+          "topic": "TWK",
+          "title": "Bahasa Indonesia",
+          "path": "courses/skd/modules/19.md",
+          "solution": "courses/skd/pembahasan/19.md",
+          "minutes": 45,
+          "phase": 3,
+          "status": "published"
+        },
+        {
+          "id": 20,
+          "topic": "TKP",
+          "title": "Teknologi dan profesionalisme",
+          "path": "courses/skd/modules/20.md",
+          "solution": "courses/skd/pembahasan/20.md",
+          "minutes": 75,
+          "phase": 3,
+          "status": "published"
+        },
+        {
+          "id": 21,
+          "topic": "SKD",
+          "title": "Simulasi 2 · Pembagian waktu",
+          "path": "courses/skd/modules/21.md",
+          "solution": "courses/skd/pembahasan/21.md",
+          "minutes": 120,
+          "phase": 3,
+          "status": "published"
+        },
+        {
+          "id": 22,
+          "topic": "SKD",
+          "title": "Bedah simulasi 2",
+          "path": "courses/skd/modules/22.md",
+          "solution": "courses/skd/pembahasan/22.md",
+          "minutes": 60,
+          "phase": 4,
+          "status": "published"
+        },
+        {
+          "id": 23,
+          "topic": "TWK",
+          "title": "Integritas",
+          "path": "courses/skd/modules/23.md",
+          "solution": "courses/skd/pembahasan/23.md",
+          "minutes": 60,
+          "phase": 4,
+          "status": "published"
+        },
+        {
+          "id": 24,
+          "topic": "TIU",
+          "title": "Latihan kecepatan",
+          "path": "courses/skd/modules/24.md",
+          "solution": "courses/skd/pembahasan/24.md",
+          "minutes": 60,
+          "phase": 4,
+          "status": "published"
+        },
+        {
+          "id": 25,
+          "topic": "TKP",
+          "title": "Latihan kecepatan",
+          "path": "courses/skd/modules/25.md",
+          "solution": "courses/skd/pembahasan/25.md",
+          "minutes": 60,
+          "phase": 4,
+          "status": "published"
+        },
+        {
+          "id": 26,
+          "topic": "TWK",
+          "title": "Latihan kecepatan",
+          "path": "courses/skd/modules/26.md",
+          "solution": "courses/skd/pembahasan/26.md",
+          "minutes": 50,
+          "phase": 4,
+          "status": "published"
+        },
+        {
+          "id": 27,
+          "topic": "SKD",
+          "title": "Uji ulang kelemahan",
+          "path": "courses/skd/modules/27.md",
+          "solution": "courses/skd/pembahasan/27.md",
+          "minutes": 60,
+          "phase": 4,
+          "status": "published"
+        },
+        {
+          "id": 28,
+          "topic": "SKD",
+          "title": "Simulasi 3 · Kondisi ujian",
+          "path": "courses/skd/modules/28.md",
+          "solution": "courses/skd/pembahasan/28.md",
+          "minutes": 120,
+          "phase": 4,
+          "status": "published"
+        },
+        {
+          "id": 29,
+          "topic": "SKD",
+          "title": "Bedah simulasi 3",
+          "path": "courses/skd/modules/29.md",
+          "solution": "courses/skd/pembahasan/29.md",
+          "minutes": 60,
+          "phase": 5,
+          "status": "published"
+        },
+        {
+          "id": 30,
+          "topic": "SKD",
+          "title": "Perbaiki bagian terlemah",
+          "path": "courses/skd/modules/30.md",
+          "solution": "courses/skd/pembahasan/30.md",
+          "minutes": 60,
+          "phase": 5,
+          "status": "published"
+        },
+        {
+          "id": 31,
+          "topic": "SKD",
+          "title": "Tes campuran singkat",
+          "path": "courses/skd/modules/31.md",
+          "solution": "courses/skd/pembahasan/31.md",
+          "minutes": 55,
+          "phase": 5,
+          "status": "published"
+        },
+        {
+          "id": 32,
+          "topic": "SKD",
+          "title": "Latihan strategi",
+          "path": "courses/skd/modules/32.md",
+          "solution": "courses/skd/pembahasan/32.md",
+          "minutes": 45,
+          "phase": 5,
+          "status": "published"
+        },
+        {
+          "id": 33,
+          "topic": "SKD",
+          "title": "Ulangi catatan penting",
+          "path": "courses/skd/modules/33.md",
+          "solution": "courses/skd/pembahasan/33.md",
+          "minutes": 35,
+          "phase": 5,
+          "status": "published"
+        },
+        {
+          "id": 34,
+          "topic": "SKD",
+          "title": "Simulasi 4 · Gladi bersih",
+          "path": "courses/skd/modules/34.md",
+          "solution": "courses/skd/pembahasan/34.md",
+          "minutes": 120,
+          "phase": 5,
+          "status": "published"
+        },
+        {
+          "id": 35,
+          "topic": "SKD",
+          "title": "Evaluasi akhir",
+          "path": "courses/skd/modules/35.md",
+          "solution": "courses/skd/pembahasan/35.md",
+          "minutes": 45,
+          "phase": 5,
+          "status": "published"
+        },
+        {
+          "id": 36,
+          "topic": "SKD",
+          "title": "Persiapan terakhir",
+          "path": "courses/skd/modules/36.md",
+          "solution": "courses/skd/pembahasan/36.md",
+          "minutes": 20,
+          "phase": 6,
+          "status": "published"
+        }
+      ]
+    }
+  ]
 }

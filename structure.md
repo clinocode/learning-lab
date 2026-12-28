@@ -13,6 +13,9 @@ assets/js/progress.js
 assets/js/storage.js
 assets/js/theme.js
 config/courses.json
+courses/skd/roadmap.md
+courses/skd/modules/01.md … 36.md
+courses/skd/pembahasan/01.md … 36.md
 docs/architecture.md
 docs/development-roadmap.md
 docs/learning-methodology.md
@@ -38,4 +41,4 @@ templates/project-template.md
 - docs: architecture, learning method and development roadmap.
 
 ## Status
-No courses are currently published. Reading settings and local progress support remain available. Journal persistence and automated reviews are pending.
+The SKD CPNS syllabus has 36 modules across six phases, separate explanations, a 30-question diagnostic and four guided mock exam sessions. Full exam sets are external. Only completion is stored for the course, not scores. Reading settings and local progress support remain available. Journal persistence and automated reviews are pending.
