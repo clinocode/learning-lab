@@ -1,7 +1,8 @@
-- [Home](/)
+- [Beranda](/)
 - [Dashboard](/pages/dashboard.md)
-- [SKD CPNS · Silabus](/courses/skd/roadmap.md)
-    - **Fase 1 · Kenali pola soal**
+- [Bank soal & simulasi CAT](https://clinocode.github.io/learning-lab/latihan/)
+- [SKD · 36 hari](/courses/skd/roadmap.md)
+    - **01 · Kenali pola soal**
         - [01 · Tes awal](/courses/skd/modules/01.md)
         - [02 · TIU · Hitung cepat](/courses/skd/modules/02.md)
         - [03 · TWK · Pancasila](/courses/skd/modules/03.md)
@@ -9,7 +10,7 @@
         - [05 · TIU · Deret angka](/courses/skd/modules/05.md)
         - [06 · TIU · Silogisme dan penalaran induktif](/courses/skd/modules/06.md)
         - [07 · Tes campuran](/courses/skd/modules/07.md)
-    - **Fase 2 · Kuasai dasar**
+    - **02 · Kuasai dasar**
         - [08 · TWK · UUD 1945](/courses/skd/modules/08.md)
         - [09 · TIU · Perbandingan kuantitatif](/courses/skd/modules/09.md)
         - [10 · TKP · Jejaring kerja](/courses/skd/modules/10.md)
@@ -17,7 +18,7 @@
         - [12 · TWK · Nasionalisme dan bela negara](/courses/skd/modules/12.md)
         - [13 · TIU · Serial, analogi, dan matriks gambar](/courses/skd/modules/13.md)
         - [14 · Simulasi 1 · Skor awal](/courses/skd/modules/14.md)
-    - **Fase 3 · Uji cara menjawab**
+    - **03 · Uji cara menjawab**
         - [15 · Bedah simulasi 1](/courses/skd/modules/15.md)
         - [16 · TWK · NKRI dan Bhinneka Tunggal Ika](/courses/skd/modules/16.md)
         - [17 · TKP · Sosial budaya dan antiradikalisme](/courses/skd/modules/17.md)
@@ -25,7 +26,7 @@
         - [19 · TWK · Bahasa Indonesia](/courses/skd/modules/19.md)
         - [20 · TKP · Teknologi dan profesionalisme](/courses/skd/modules/20.md)
         - [21 · Simulasi 2 · Pembagian waktu](/courses/skd/modules/21.md)
-    - **Fase 4 · Latih kecepatan**
+    - **04 · Latih kecepatan**
         - [22 · Bedah simulasi 2](/courses/skd/modules/22.md)
         - [23 · TWK · Integritas](/courses/skd/modules/23.md)
         - [24 · TIU · Latihan kecepatan](/courses/skd/modules/24.md)
@@ -33,7 +34,7 @@
         - [26 · TWK · Latihan kecepatan](/courses/skd/modules/26.md)
         - [27 · Uji ulang kelemahan](/courses/skd/modules/27.md)
         - [28 · Simulasi 3 · Kondisi ujian](/courses/skd/modules/28.md)
-    - **Fase 5 · Mantapkan strategi**
+    - **05 · Mantapkan strategi**
         - [29 · Bedah simulasi 3](/courses/skd/modules/29.md)
         - [30 · Perbaiki bagian terlemah](/courses/skd/modules/30.md)
         - [31 · Tes campuran singkat](/courses/skd/modules/31.md)
@@ -41,8 +42,55 @@
         - [33 · Ulangi catatan penting](/courses/skd/modules/33.md)
         - [34 · Simulasi 4 · Gladi bersih](/courses/skd/modules/34.md)
         - [35 · Evaluasi akhir](/courses/skd/modules/35.md)
-    - **Fase 6 · Siap ujian**
+    - **06 · Siap ujian**
         - [36 · Persiapan terakhir](/courses/skd/modules/36.md)
+- [SKB Pranata Komputer](/courses/skb/roadmap.md)
+    - **01 · Arsitektur TI**
+        - [01 · Arsitektur enterprise](/courses/skb/modules/01.md)
+        - [02 · Portofolio dan prioritas TI](/courses/skb/modules/02.md)
+        - [03 · Integrasi dan kepemilikan data](/courses/skb/modules/03.md)
+    - **02 · Manajemen layanan**
+        - [04 · Insiden, masalah, dan permintaan](/courses/skb/modules/04.md)
+        - [05 · SLA dan indikator layanan](/courses/skb/modules/05.md)
+        - [06 · Perubahan dan rilis](/courses/skb/modules/06.md)
+    - **03 · Pengelolaan data**
+        - [07 · Model relasional dan normalisasi](/courses/skb/modules/07.md)
+        - [08 · SQL dan penggandaan baris](/courses/skb/modules/08.md)
+        - [09 · Transaksi dan konkurensi](/courses/skb/modules/09.md)
+    - **04 · Manajemen risiko**
+        - [10 · Risiko inheren dan residual](/courses/skb/modules/10.md)
+        - [11 · Hak akses dan jejak audit](/courses/skb/modules/11.md)
+        - [12 · Pemulihan bencana](/courses/skb/modules/12.md)
+    - **05 · Infrastruktur**
+        - [13 · Jaringan dan alur permintaan](/courses/skb/modules/13.md)
+        - [14 · Kapasitas dan antrean](/courses/skb/modules/14.md)
+        - [15 · Ketersediaan dan observabilitas](/courses/skb/modules/15.md)
+    - **06 · Sistem informasi dan multimedia**
+        - [16 · Kebutuhan, UML, dan proses](/courses/skb/modules/16.md)
+        - [17 · Pengujian dan kualitas rilis](/courses/skb/modules/17.md)
+        - [18 · Multimedia dan aksesibilitas](/courses/skb/modules/18.md)
+- [Kemenkum Pusat](/courses/pusat/roadmap.md)
+    - **01 · Organisasi dan jabatan**
+        - [01 · Peta organisasi Kemenkum Pusat](/courses/pusat/modules/01.md)
+        - [02 · Dukungan, pengawasan, dan kebijakan](/courses/pusat/modules/02.md)
+        - [03 · Pranata Komputer Ahli Pertama](/courses/pusat/modules/03.md)
+    - **02 · Layanan dan nilai ASN**
+        - [04 · SPBE dan layanan lintas unit](/courses/pusat/modules/04.md)
+        - [05 · BerAKHLAK dalam keputusan teknis](/courses/pusat/modules/05.md)
+        - [06 · Studi kasus terpadu dan komunikasi](/courses/pusat/modules/06.md)
+- [Administrasi CPNS](/courses/admin/roadmap.md)
+    - **01 · Pendaftaran dan SKD**
+        - [01 · Arsip dan verifikasi administrasi](/courses/admin/modules/01.md)
+        - [02 · Hasil administrasi dan sanggah](/courses/admin/modules/02.md)
+        - [03 · Kartu, lokasi, dan sesi SKD](/courses/admin/modules/03.md)
+    - **02 · SKB hingga pemberkasan**
+        - [04 · Hasil SKD dan persiapan SKB](/courses/admin/modules/04.md)
+        - [05 · Kelulusan akhir dan pemberkasan](/courses/admin/modules/05.md)
+- [Strategi dan stamina](/courses/ritme/roadmap.md)
+    - **01 · Rutinitas belajar**
+        - [01 · Ritme belajar 36 hari](/courses/ritme/modules/01.md)
+        - [02 · Fokus saat CAT](/courses/ritme/modules/02.md)
+        - [03 · Catatan kesalahan dan pemulihan](/courses/ritme/modules/03.md)
 - [Learning Journal](/pages/learning-journal.md)
 - [Review Center](/pages/review-center.md)
 - [Learning Method](/docs/learning-methodology.md)

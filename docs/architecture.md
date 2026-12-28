@@ -1,3 +1,3 @@
 # Architecture
 
-Docsify renders Markdown and static code examples. JavaScript handles navigation, theme and completion tracking. Progress stays in localStorage on the current browser. GitHub Pages can serve the repository root without a build step.
+GitHub Pages serves Docsify from the project root and the standalone quiz under latihan/. Course metadata in config/courses.json is mirrored by the sidebar and progress counts in assets/js/app.js. The practice bank is local. Session state and summaries share the lab.v1 storage prefix with the dashboard. No server receives answers. Lesson cases are illustrative.

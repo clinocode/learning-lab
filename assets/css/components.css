@@ -209,3 +209,19 @@ body .markdown-section button[data-complete]:disabled { background: var(--wash);
   .skd-status { grid-template-columns: 1fr; }
   body .markdown-section .skd-status a { grid-column: 1; grid-row: auto; margin-top: .5em; }
 }
+
+.course-parent{position:relative}
+body .sidebar .sidebar-nav li.course-parent > a{padding-right:2.7rem;min-height:43px}
+.course-open{position:absolute;top:0;right:0;width:42px;height:42px;background:transparent;border:0;color:var(--accent);border-radius:8px}
+.course-open:hover{background:var(--wash)}
+.course-open::before{content:"+";font:500 1.35rem var(--mono)}
+.course-open[aria-expanded=true]::before{content:"−"}
+.course-index{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem;margin:1.4rem 0}
+body .markdown-section .course-index a{display:flex;flex-direction:column;align-items:flex-start;gap:.6rem;text-decoration:none;border:1px solid var(--rule);border-radius:14px;background:var(--rail);padding:1.1em}
+body .markdown-section .course-index a:hover{border-color:var(--accent);background:var(--wash)}
+.course-index strong{line-height:1.22;font-size:1.13em}
+.course-index small{font:500 .75em var(--mono);text-transform:uppercase;letter-spacing:.05em}
+.course-index span{margin-top:auto;font-size:.86em}
+[data-history]{max-height:25rem;overflow:auto}
+[data-history] p{border-bottom:1px solid var(--rule);padding:.5em 0;font-size:.92em}
+@media(max-width:560px){.course-index{grid-template-columns:1fr}}

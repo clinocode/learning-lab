@@ -10,7 +10,7 @@ Siapkan **20–120 menit per hari**. Total waktu belajar 37 jam 25 menit, termas
 
 1. Mulai dengan [tes awal 30 soal](modules/01.md). Siapkan timer dan kertas untuk mencatat jawaban yang ragu atau lambat.
 2. Pada hari materi, baca konsep dan contoh. Coba soal sendiri sebelum membuka pembahasan. Ubah satu angka atau kondisi dan prediksi apakah jawabannya ikut berubah.
-3. Gunakan paket soal terpisah untuk memenuhi target jumlah latihan dan empat simulasi penuh. Catat skor di catatan pribadi dengan [format dashboard](../../pages/dashboard.md).
+3. Buka [bank soal dan simulasi CAT](https://clinocode.github.io/learning-lab/latihan/). Gunakan paket 1–4 di hari ke-14, 21, 28, dan 34. Sebagian soal berulang. Lengkapi dengan sumber lain bila perlu soal baru. [Dashboard](../../pages/dashboard.md) menampilkan ringkasan hasil.
 4. Tandai hari yang sudah selesai. Tanda selesai hanya tersimpan di browser ini.
 
 ## Fase 1 · Kenali pola soal

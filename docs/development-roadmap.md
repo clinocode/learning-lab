@@ -1,7 +1,3 @@
-# Development roadmap
+# Learning Lab
 
-1. Scaffold static site and navigation.
-2. Enable GitHub Pages and verify rendering.
-3. Maintain the reading interface and progress controls.
-4. Improve journal and review scheduling.
-5. SKD CPNS course published with 36 study days and a 30-question diagnostic.
+Published CPNS study tracks, phase navigation, bank exercises, four overlapping simulations, local progress and session review. Verify 2026 job-specific SKB material when published, then update the provisional 2024 mapping. Continue expanding the original question pool.

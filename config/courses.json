@@ -374,6 +374,351 @@
           "status": "published"
         }
       ]
+    },
+    {
+      "id": "skb",
+      "title": "SKB Pranata Komputer",
+      "path": "courses/skb/roadmap.md",
+      "phases": [
+        "Arsitektur TI",
+        "Manajemen layanan",
+        "Pengelolaan data",
+        "Manajemen risiko",
+        "Infrastruktur",
+        "Sistem informasi dan multimedia"
+      ],
+      "modules": [
+        {
+          "id": 1,
+          "title": "Arsitektur enterprise",
+          "phase": 1,
+          "minutes": 25,
+          "status": "published",
+          "path": "courses/skb/modules/01.md",
+          "solution": "courses/skb/pembahasan/01.md"
+        },
+        {
+          "id": 2,
+          "title": "Portofolio dan prioritas TI",
+          "phase": 1,
+          "minutes": 25,
+          "status": "published",
+          "path": "courses/skb/modules/02.md",
+          "solution": "courses/skb/pembahasan/02.md"
+        },
+        {
+          "id": 3,
+          "title": "Integrasi dan kepemilikan data",
+          "phase": 1,
+          "minutes": 25,
+          "status": "published",
+          "path": "courses/skb/modules/03.md",
+          "solution": "courses/skb/pembahasan/03.md"
+        },
+        {
+          "id": 4,
+          "title": "Insiden, masalah, dan permintaan",
+          "phase": 2,
+          "minutes": 25,
+          "status": "published",
+          "path": "courses/skb/modules/04.md",
+          "solution": "courses/skb/pembahasan/04.md"
+        },
+        {
+          "id": 5,
+          "title": "SLA dan indikator layanan",
+          "phase": 2,
+          "minutes": 25,
+          "status": "published",
+          "path": "courses/skb/modules/05.md",
+          "solution": "courses/skb/pembahasan/05.md"
+        },
+        {
+          "id": 6,
+          "title": "Perubahan dan rilis",
+          "phase": 2,
+          "minutes": 25,
+          "status": "published",
+          "path": "courses/skb/modules/06.md",
+          "solution": "courses/skb/pembahasan/06.md"
+        },
+        {
+          "id": 7,
+          "title": "Model relasional dan normalisasi",
+          "phase": 3,
+          "minutes": 25,
+          "status": "published",
+          "path": "courses/skb/modules/07.md",
+          "solution": "courses/skb/pembahasan/07.md"
+        },
+        {
+          "id": 8,
+          "title": "SQL dan penggandaan baris",
+          "phase": 3,
+          "minutes": 25,
+          "status": "published",
+          "path": "courses/skb/modules/08.md",
+          "solution": "courses/skb/pembahasan/08.md"
+        },
+        {
+          "id": 9,
+          "title": "Transaksi dan konkurensi",
+          "phase": 3,
+          "minutes": 25,
+          "status": "published",
+          "path": "courses/skb/modules/09.md",
+          "solution": "courses/skb/pembahasan/09.md"
+        },
+        {
+          "id": 10,
+          "title": "Risiko inheren dan residual",
+          "phase": 4,
+          "minutes": 25,
+          "status": "published",
+          "path": "courses/skb/modules/10.md",
+          "solution": "courses/skb/pembahasan/10.md"
+        },
+        {
+          "id": 11,
+          "title": "Hak akses dan jejak audit",
+          "phase": 4,
+          "minutes": 25,
+          "status": "published",
+          "path": "courses/skb/modules/11.md",
+          "solution": "courses/skb/pembahasan/11.md"
+        },
+        {
+          "id": 12,
+          "title": "Pemulihan bencana",
+          "phase": 4,
+          "minutes": 25,
+          "status": "published",
+          "path": "courses/skb/modules/12.md",
+          "solution": "courses/skb/pembahasan/12.md"
+        },
+        {
+          "id": 13,
+          "title": "Jaringan dan alur permintaan",
+          "phase": 5,
+          "minutes": 25,
+          "status": "published",
+          "path": "courses/skb/modules/13.md",
+          "solution": "courses/skb/pembahasan/13.md"
+        },
+        {
+          "id": 14,
+          "title": "Kapasitas dan antrean",
+          "phase": 5,
+          "minutes": 25,
+          "status": "published",
+          "path": "courses/skb/modules/14.md",
+          "solution": "courses/skb/pembahasan/14.md"
+        },
+        {
+          "id": 15,
+          "title": "Ketersediaan dan observabilitas",
+          "phase": 5,
+          "minutes": 25,
+          "status": "published",
+          "path": "courses/skb/modules/15.md",
+          "solution": "courses/skb/pembahasan/15.md"
+        },
+        {
+          "id": 16,
+          "title": "Kebutuhan, UML, dan proses",
+          "phase": 6,
+          "minutes": 25,
+          "status": "published",
+          "path": "courses/skb/modules/16.md",
+          "solution": "courses/skb/pembahasan/16.md"
+        },
+        {
+          "id": 17,
+          "title": "Pengujian dan kualitas rilis",
+          "phase": 6,
+          "minutes": 25,
+          "status": "published",
+          "path": "courses/skb/modules/17.md",
+          "solution": "courses/skb/pembahasan/17.md"
+        },
+        {
+          "id": 18,
+          "title": "Multimedia dan aksesibilitas",
+          "phase": 6,
+          "minutes": 25,
+          "status": "published",
+          "path": "courses/skb/modules/18.md",
+          "solution": "courses/skb/pembahasan/18.md"
+        }
+      ]
+    },
+    {
+      "id": "pusat",
+      "title": "Kemenkum Pusat",
+      "path": "courses/pusat/roadmap.md",
+      "phases": [
+        "Organisasi dan jabatan",
+        "Layanan dan nilai ASN"
+      ],
+      "modules": [
+        {
+          "id": 1,
+          "title": "Peta organisasi Kemenkum Pusat",
+          "phase": 1,
+          "minutes": 15,
+          "status": "published",
+          "path": "courses/pusat/modules/01.md",
+          "solution": "courses/pusat/pembahasan/01.md"
+        },
+        {
+          "id": 2,
+          "title": "Dukungan, pengawasan, dan kebijakan",
+          "phase": 1,
+          "minutes": 15,
+          "status": "published",
+          "path": "courses/pusat/modules/02.md",
+          "solution": "courses/pusat/pembahasan/02.md"
+        },
+        {
+          "id": 3,
+          "title": "Pranata Komputer Ahli Pertama",
+          "phase": 1,
+          "minutes": 15,
+          "status": "published",
+          "path": "courses/pusat/modules/03.md",
+          "solution": "courses/pusat/pembahasan/03.md"
+        },
+        {
+          "id": 4,
+          "title": "SPBE dan layanan lintas unit",
+          "phase": 2,
+          "minutes": 15,
+          "status": "published",
+          "path": "courses/pusat/modules/04.md",
+          "solution": "courses/pusat/pembahasan/04.md"
+        },
+        {
+          "id": 5,
+          "title": "BerAKHLAK dalam keputusan teknis",
+          "phase": 2,
+          "minutes": 15,
+          "status": "published",
+          "path": "courses/pusat/modules/05.md",
+          "solution": "courses/pusat/pembahasan/05.md"
+        },
+        {
+          "id": 6,
+          "title": "Studi kasus terpadu dan komunikasi",
+          "phase": 2,
+          "minutes": 15,
+          "status": "published",
+          "path": "courses/pusat/modules/06.md",
+          "solution": "courses/pusat/pembahasan/06.md"
+        }
+      ]
+    },
+    {
+      "id": "admin",
+      "title": "Administrasi CPNS",
+      "path": "courses/admin/roadmap.md",
+      "phases": [
+        "Pendaftaran dan SKD",
+        "SKB hingga pemberkasan"
+      ],
+      "modules": [
+        {
+          "id": 1,
+          "title": "Arsip dan verifikasi administrasi",
+          "phase": 1,
+          "minutes": 10,
+          "status": "published",
+          "path": "courses/admin/modules/01.md",
+          "solution": "courses/admin/pembahasan/01.md"
+        },
+        {
+          "id": 2,
+          "title": "Hasil administrasi dan sanggah",
+          "phase": 1,
+          "minutes": 10,
+          "status": "published",
+          "path": "courses/admin/modules/02.md",
+          "solution": "courses/admin/pembahasan/02.md"
+        },
+        {
+          "id": 3,
+          "title": "Kartu, lokasi, dan sesi SKD",
+          "phase": 1,
+          "minutes": 10,
+          "status": "published",
+          "path": "courses/admin/modules/03.md",
+          "solution": "courses/admin/pembahasan/03.md"
+        },
+        {
+          "id": 4,
+          "title": "Hasil SKD dan persiapan SKB",
+          "phase": 2,
+          "minutes": 10,
+          "status": "published",
+          "path": "courses/admin/modules/04.md",
+          "solution": "courses/admin/pembahasan/04.md"
+        },
+        {
+          "id": 5,
+          "title": "Kelulusan akhir dan pemberkasan",
+          "phase": 2,
+          "minutes": 10,
+          "status": "published",
+          "path": "courses/admin/modules/05.md",
+          "solution": "courses/admin/pembahasan/05.md"
+        }
+      ]
+    },
+    {
+      "id": "ritme",
+      "title": "Strategi dan stamina",
+      "path": "courses/ritme/roadmap.md",
+      "phases": [
+        "Rutinitas belajar"
+      ],
+      "modules": [
+        {
+          "id": 1,
+          "title": "Ritme belajar 36 hari",
+          "phase": 1,
+          "minutes": 10,
+          "status": "published",
+          "path": "courses/ritme/modules/01.md",
+          "solution": "courses/ritme/pembahasan/01.md"
+        },
+        {
+          "id": 2,
+          "title": "Fokus saat CAT",
+          "phase": 1,
+          "minutes": 10,
+          "status": "published",
+          "path": "courses/ritme/modules/02.md",
+          "solution": "courses/ritme/pembahasan/02.md"
+        },
+        {
+          "id": 3,
+          "title": "Catatan kesalahan dan pemulihan",
+          "phase": 1,
+          "minutes": 10,
+          "status": "published",
+          "path": "courses/ritme/modules/03.md",
+          "solution": "courses/ritme/pembahasan/03.md"
+        }
+      ]
     }
-  ]
+  ],
+  "practice": {
+    "path": "latihan/index.html",
+    "sections": [
+      "TWK",
+      "TIU",
+      "TKP",
+      "SKB"
+    ],
+    "packs": 4
+  }
 }

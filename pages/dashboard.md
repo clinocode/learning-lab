@@ -6,9 +6,31 @@
 
 [Buka silabus](../courses/skd/roadmap.md) · [Tes awal](../courses/skd/modules/01.md)
 
+## [SKB Pranata Komputer](../courses/skb/roadmap.md)
+
+<div class="skd-status" data-course="skb"><span>Progres belajar</span><progress value="0" max="18" aria-label="SKB Pranata Komputer"></progress><a href="#/courses/skb/modules/01">Mulai →</a></div>
+
+## [Kemenkum Pusat](../courses/pusat/roadmap.md)
+
+<div class="skd-status" data-course="pusat"><span>Progres belajar</span><progress value="0" max="6" aria-label="Kemenkum Pusat"></progress><a href="#/courses/pusat/modules/01">Mulai →</a></div>
+
+## [Administrasi CPNS](../courses/admin/roadmap.md)
+
+<div class="skd-status" data-course="admin"><span>Progres belajar</span><progress value="0" max="5" aria-label="Administrasi CPNS"></progress><a href="#/courses/admin/modules/01">Mulai →</a></div>
+
+## [Strategi dan stamina](../courses/ritme/roadmap.md)
+
+<div class="skd-status" data-course="ritme"><span>Progres belajar</span><progress value="0" max="3" aria-label="Strategi dan stamina"></progress><a href="#/courses/ritme/modules/01">Mulai →</a></div>
+
+## Hasil latihan
+
+<div data-history>Belum ada sesi di browser ini.</div>
+
+[Buka bank soal dan tinjau sesi terakhir](https://clinocode.github.io/learning-lab/latihan/)
+
 ## Catatan simulasi
 
-Salin tabel berikut ke catatan pribadi setiap kali selesai simulasi. Situs hanya menyimpan tanda selesai di browser ini.
+Ringkasan 20 sesi terakhir tersimpan di browser ini. Salin tabel jika ingin mencatat durasi per bagian atau hasil dari sumber lain.
 
 | Bagian | Soal | Skor | Menit | Kosong |
 | --- | --- | --- | --- | --- |
