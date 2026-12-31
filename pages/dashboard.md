@@ -22,6 +22,10 @@
 
 <div class="skd-status" data-course="ritme"><span>Progres belajar</span><progress value="0" max="3" aria-label="Strategi dan stamina"></progress><a href="#/courses/ritme/modules/01">Mulai →</a></div>
 
+## Tantangan 02 · SKD lanjutan
+
+[Mulai simulasi 55 soal](https://clinocode.github.io/learning-lab/latihan/?mode=tantangan) · 50 menit · 15 TWK, 18 TIU, 22 TKP
+
 ## Hasil latihan
 
 <div data-history>Belum ada sesi di browser ini.</div>
