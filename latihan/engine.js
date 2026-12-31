@@ -66,8 +66,8 @@ function shuffle(array,random){
 function build(mode,seed,filter=''){
   let state=seed;
   const rnd=()=>((state=(Math.imul(1664525,state)+1013904223)>>>0)/4294967296);
-  const bank=[...fixed,...numerik(seed)];
-  const counts={CAT:[30,35,45],half:[15,18,22],short:[12,14,18],mix:[6,6,8]};
+  const bank=mode==='tantangan'?tantangan:[...fixed,...numerik(seed)];
+  const counts={tantangan:[15,18,22],CAT:[30,35,45],half:[15,18,22],short:[12,14,18],mix:[6,6,8]};
   const groups=['TWK','TIU','TKP'];
   const list=counts[mode]?groups.flatMap((k,i)=>shuffle(bank.filter(x=>x.area===k),rnd).slice(0,counts[mode][i])):shuffle(bank.filter(x=>x.area===mode&&(!filter||x.topic===filter)),rnd);
   return list.map(x=>{
@@ -80,8 +80,8 @@ function results(s){
   s.q.forEach((x,i)=>{
     const score=x.points[s.answers[i]]||0;
     for(const [bucket,key] of [[parts,x.area],[topics,x.area+' · '+x.topic]]){
-      const row=bucket[key] ||= {value:0,max:0,blank:0,n:0};
-      row.value+=score; row.max+=5; row.n++; if(!score) row.blank++;
+      const row=bucket[key] ||= {value:0,max:0,blank:0,wrong:0,n:0};
+      row.value+=score; row.max+=5; row.n++; if(s.answers[i]==null) row.blank++; else if(!score) row.wrong++;
     }
   });
   return {parts,topics,total:Object.values(parts).reduce((n,x)=>n+x.value,0)};
