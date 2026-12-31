@@ -1,6 +1,7 @@
 const $=id=>document.getElementById(id), screenBox=$('screen');
 const params=new URLSearchParams(location.search), key='cpns.active.v1', hist='cpns.history.v1';
 const modes={TWK:'TWK · Wawasan kebangsaan',TIU:'TIU · Intelegensia umum',TKP:'TKP · Karakteristik pribadi',SKB:'SKB · Pranata Komputer',mix:'Campuran · 20 soal',short:'Campuran · 44 soal',half:'Campuran · 55 soal',CAT:'Simulasi lengkap · 110 soal'};
+if(typeof tantangan!=='undefined')modes.tantangan='Tantangan 02 · 55 soal lanjutan';
 const esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 let session=LabStorage.get(key,null),timer,stored=true;
 const labels='ABCDE';
@@ -18,7 +19,7 @@ function home(){
   screenBox.innerHTML='<div class="kicker">CPNS / Latihan mandiri</div><h1>Bank soal & simulasi CAT</h1><p>Pilih topik untuk belajar atau kerjakan satu paket berwaktu. Pembahasan terbuka setelah sesi selesai.</p>'+
   (session&&!session.done?'<div class="panel"><b>Sesi belum selesai · '+modes[session.mode]+'</b><p>Waktu tetap berjalan. Selesaikan sesi ini sebelum memulai sesi lain.</p>'+btn('Kembali ke sesi','resume','primary')+'</div>':
   '<div class="grid"><section class="panel"><h2>Susun sesi</h2><label for="mode">Jenis latihan</label><select id="mode">'+options(modes,initial)+'</select><div id="settings"></div><p id="summary" aria-live="polite"></p>'+btn('Mulai latihan →','start','primary')+'</section>'+
-  '<aside class="panel"><div class="kicker">Sebelum mulai</div><h2>Bagaimana nilainya?</h2><p>TWK, TIU dan latihan SKB mendapat 5 poin jika benar. Pilihan TKP memakai bobot latihan 1–5. Kosong bernilai 0.</p><p>Empat paket memakai bank bersama. Urutan, pilihan dan angka bervariasi, sehingga beberapa soal dapat berulang.</p><small>Soal orisinal untuk belajar. Skor bukan prediksi kelulusan. SKB di sini berupa kuis singkat dengan skala latihan.</small><p><a href="https://cat.bkn.go.id/">Kenali CAT BKN</a></p></aside></div>')+
+  '<aside class="panel"><div class="kicker">Sebelum mulai</div><h2>Bagaimana nilainya?</h2><p>TWK, TIU dan latihan SKB mendapat 5 poin jika benar. Pilihan TKP memakai bobot latihan 1–5. Kosong bernilai 0.</p><p>Tantangan 02 punya 55 soal tersendiri. Empat paket CAT memakai bank bersama. Urutan, pilihan dan angka bervariasi, sehingga beberapa soal dapat berulang.</p><small>Soal orisinal untuk belajar. Skor bukan prediksi kelulusan. SKB di sini berupa kuis singkat dengan skala latihan.</small><p><a href="https://cat.bkn.go.id/">Kenali CAT BKN</a></p></aside></div>')+
   (session?.done?btn('Tinjau sesi terakhir','review'):'')+
   '<h2>Riwayat di browser ini</h2>'+ (historyList().slice(0,10).map(x=>'<div class="row compact"><span>'+esc(x.date)+' · '+esc(x.label)+'</span><b>'+x.total+' / '+x.max+'</b></div>').join('')||'<p>Belum ada sesi selesai.</p>')+
   '<p class="hint">Hanya sesi terbaru yang menyimpan jawaban terperinci. Ringkasan 20 sesi terakhir disimpan di browser ini.</p>';
@@ -26,6 +27,11 @@ function home(){
 }
 function settings(){
   const mode=$('mode').value;
+  if(mode==='tantangan'){
+    $('settings').innerHTML='<input id="mins" type="hidden" value="50"><p>50 menit · 15 TWK, 18 TIU, 22 TKP</p><p>Kerjakan tanpa kalkulator atau pencarian. Tandai jawaban yang meragukan dan cek kembali sebelum selesai.</p>';
+    $('summary').textContent='55 soal · Maksimum 275 poin';
+    return;
+  }
   const pool=mode==='TIU'?numerik(1):fixed.filter(x=>x.area===mode);
   const topics=[...new Set(pool.map(x=>x.topic))];
   const mins={half:50,short:40,mix:20,TWK:25,TIU:35,TKP:35,SKB:20,CAT:100};
@@ -47,7 +53,7 @@ function start(){
   const mins=Number($('mins').value);
   let q=build(mode,seed,filter);
   if(!filter&&['TWK','TKP'].includes(mode))q=q.slice(0,mode==='TWK'?30:45);
-  session={mode,label:mode+(pack?' · Paket '+pack:'')+(filter?' · '+filter:''),q,answers:Array(q.length).fill(null),flags:Array(q.length).fill(false),index:0,deadline:mins?Date.now()+mins*60000:0,done:false};
+  session={mode,startedAt:Date.now(),label:(mode==='tantangan'?'Tantangan 02':mode)+(pack?' · Paket '+pack:'')+(filter?' · '+filter:''),q,answers:Array(q.length).fill(null),flags:Array(q.length).fill(false),index:0,deadline:mins?Date.now()+mins*60000:0,done:false};
   save();resume();
 }
 function resume(){
@@ -77,20 +83,26 @@ function finish(auto=false){
   if(session.done)return;
   clearInterval(timer);session.done=true;session.auto=auto;
   const {total,parts}=results(session);
+  if(session.startedAt){
+    const seconds=Math.max(0,Math.floor((Math.min(Date.now(),session.deadline||Infinity)-session.startedAt)/1000));
+    session.duration=Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0');
+  }
   session.date=new Date().toLocaleString('id-ID');
   save();
-  stored=LabStorage.set(hist,[{date:session.date,label:session.label,total,max:session.q.length*5,parts},...historyList()].slice(0,20))&&stored;
+  stored=LabStorage.set(hist,[{date:session.date,label:session.label+(session.duration?' · Durasi '+session.duration:''),total,max:session.q.length*5,parts},...historyList()].slice(0,20))&&stored;
   review();
 }
 function review(){
   const {q,answers,flags}=session,{total,parts,topics}=results(session);
   const weak=Object.entries(topics).filter(([,x])=>x.value<x.max).sort((a,b)=>a[1].value/a[1].max-b[1].value/b[1].max);
   screenBox.innerHTML='<div class="kicker">'+esc(session.label)+' / '+(session.auto?'Waktu habis':'Sesi selesai')+'</div><h1>Hasil latihan</h1><div class="grid"><div class="panel"><div class="score">'+total+' / '+q.length*5+'</div>'+
-    Object.entries(parts).map(([area,x])=>'<div class="row compact"><b>'+area+'</b><span>'+x.value+' / '+x.max+' · '+x.blank+' kosong</span></div>').join('')+
+    (session.duration?'<p>Waktu pengerjaan · '+esc(session.duration)+' (menit:detik)</p>':'')+
+    Object.entries(parts).map(([area,x])=>'<div class="row compact"><b>'+area+'</b><span>'+x.value+' / '+x.max+' · '+(area==='TKP'?'':x.wrong+' salah · ')+x.blank+' kosong</span></div>').join('')+
     '<small>Bobot TKP dan skala kuis SKB untuk latihan mandiri.</small></div><div class="panel"><h2>Prioritas latihan</h2>'+
     (weak.slice(0,3).map(([topic,x])=>'<p>'+esc(topic)+' · '+x.value+'/'+x.max+'</p>').join('')||'Poin penuh. Uji kembali pada soal berbeda.')+
     '<div class="actions">'+btn('Pilih latihan lain','home','primary')+'</div></div></div>'+
     (!stored?'<p class="warn">Hasil tidak tersimpan sepenuhnya. Catat skor sebelum keluar.</p>':'')+
+    (session.mode==='tantangan'?'<p>Rujukan TWK · <a href="https://jdih.dpr.go.id/index/uu1945" target="_blank" rel="noopener">UUD 1945 di JDIH DPR</a></p>':'')+
     '<h2>Pembahasan</h2><label><input type="checkbox" id="weak"> Hanya yang belum penuh atau ditandai</label><div id="review"></div>';
   function list(){
     $('review').innerHTML=q.map((x,i)=>{
