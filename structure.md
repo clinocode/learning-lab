@@ -30,6 +30,7 @@ courses/ritme/modules/01.md … 03.md
 courses/ritme/pembahasan/01.md … 03.md
 latihan/index.html
 latihan/bank.js
+latihan/tantangan.js
 latihan/engine.js
 latihan/exam.js
 latihan/style.css
@@ -58,4 +59,4 @@ templates/project-template.md
 - docs: architecture, learning method and development roadmap.
 
 ## Status
-68 modules across SKD, SKB, Kemenkum Pusat, administration and study habits. Each has a separate discussion. The standalone practice page uses shared questions and variable TIU exercises. Four seeded SKD simulations may repeat questions. TKP weights are illustrative. Browser storage holds completion, one detailed session and up to 20 summaries. The journal is a manual template. No user accounts, backend or automatic reminders.
+68 modules across SKD, SKB, Kemenkum Pusat, administration and study habits. Each has a separate discussion. The standalone practice page uses shared questions and variable TIU exercises. Four seeded SKD simulations may repeat questions. Tantangan 02 uses a separate set of 55 questions with a 50-minute timer. New session summaries include elapsed time. TKP weights are illustrative. Browser storage holds completion, one detailed session and up to 20 summaries. The journal is a manual template. No user accounts, backend or automatic reminders.
